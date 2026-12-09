@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+langgraph
+langchain-groq
+pdfplumber
+python-multipart
+pydantic
